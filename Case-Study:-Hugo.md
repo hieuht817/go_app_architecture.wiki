@@ -16,9 +16,9 @@ Static Web Engine
 
 ### Portable
 - download & run
-- no need 
-  - admin privileges, 
-  - DB, 
+- no need
+  - admin privileges,
+  - DB,
   - runtimes
   - intepreters
   - ext lib
@@ -34,7 +34,8 @@ Static Web Engine
   - static site generator (reads >> writes)
     - build a page when content created
     - optimized for viewing
-    -great writing experience
+    - great writing experience
+
 ### Install
 ### Using
 ### Configuration
@@ -56,4 +57,3 @@ Static Web Engine
 ## Tools
 
 ## Cmd
-
