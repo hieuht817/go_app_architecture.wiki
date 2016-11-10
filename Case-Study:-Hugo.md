@@ -5,6 +5,7 @@ Static Web Engine
 ### Fast
 - speed: ms for entire site
 - performance
+
 ### Modern
 ### Fun
 ### Simple
@@ -12,6 +13,7 @@ Static Web Engine
 - any URL structure
 - any content organization
 - any metadata format: YAML, TOML, JSON
+
 ### Portable
 - download & run
 - no need 
@@ -27,3 +29,31 @@ Static Web Engine
   - any host...
 
 ## Quickstart
+### Intro
+- general-purpose website framework
+  - static site generator (reads >> writes)
+    - build a page when content created
+    - optimized for viewing
+    -great writing experience
+### Install
+### Using
+### Configuration
+### Source Organization
+
+
+## Content
+
+## Themes
+
+## Templates
+
+## Taxanomies
+
+## Extras
+
+## Tutorials
+
+## Tools
+
+## Cmd
+
