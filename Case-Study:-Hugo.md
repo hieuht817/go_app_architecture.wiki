@@ -95,7 +95,26 @@ Static Web Engine
 - Blogger, Comopany site, Portfolio, Doc
 
 ### Install
+#### Hugo
+- Binary
+- Compile go src
+  - prerequisite
+    - git
+    - go 1.5+
+    `go get -v github.com/spf13/hugo`
+
+#### Pygments
+- source code Highlighting
+- python-based
+
+#### Upgrading
+- replace bin
+- update src
+`go get -u -v github.com/spf13/hugo`
+
+
 ### Using
+
 ### Configuration
 ### Source Organization
 
