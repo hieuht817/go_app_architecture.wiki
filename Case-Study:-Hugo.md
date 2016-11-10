@@ -114,7 +114,43 @@ Static Web Engine
 
 
 ### Using
-
+- common
+```sh
+hugo
+# run in current dir
+# gen website to `public/` dir
+```
+- develop (instant feedback)
+```sh
+hugo -s ~/Code/hugo/docs
+# watch fs for changes by default
+# rebuild ASA change
+```
+- run a server & create site preview
+  - implement LiveReload tech
+```sh
+hugo server -ws ~/Code/hugo/docs
+```
+- deploying
+ - 0. Clean: drafts ...)
+  - work around
+  ```sh
+  hugo server -wDs ~/Code/hugo/docs -d dev
+  # use different dirs for dev and prod
+  ```
+ - 1. run `hugo`
+ - 2. copy `public/` to production webserver
+  - by FTP, WebDAV, Rsync, `git push`
+  - to: S3, Firebase Hosting ...
+- serve website with hugo
+  - may actually deploy just source files
+  - hugo gen and serve
+  ```sh
+  hugo server --baseURL=http://yoursite.org/ \
+              --port=80 \
+              --appendPort=false \
+              --bind=87.245.198.50
+  ```
 ### Configuration
 ### Source Organization
 
