@@ -35,6 +35,64 @@ Static Web Engine
     - build a page when content created
     - optimized for viewing
     - great writing experience
+- fast
+- secure
+- any hosting
+- no dependencies
+- no DB
+- instant build times
+- auto rebuild
+- fast feedback loop
+    - essential for designing
+    - creating content
+- flow
+  - rendered on a computer
+  - copy to HTTP server
+- tools for build & test
+  - built-in HTTP server: `hugo server`
+  - publish: `hugo`, `baseurl`
+#### Internal
+- takes a src dir (files & templates) -> complete website
+#### Features
+- General
+  - Fast: ~1ms/page
+  - Cross-platform
+  - Easy Installation
+  - Render changes (LiveReload)
+  - Theme
+  - Any Host
+- Organization
+  - Straight
+  - website sections
+  - customizable URLs
+  - configurable Taxanomies (categories, tags...) -> custom content org
+  - sort content
+  - ToC gen
+  - Dynamic menu
+  - Pretty URLs
+  - Permalink
+  - Aliases
+- Content
+  - Markdown (natively)
+  - other: external helpers
+  - TOML, YAML, JSON metadata (frontmatter)
+  - customizable homepage
+  - multiple content types
+  - auto & user defined summaries
+  - Shortcodes -> rich content inside of Markdown
+  - "minutes to read"
+  - wordcount
+- Additional
+  - Disqus
+  - GA
+  - RSS
+  - Go, Amber, Ace HTML templates
+  - Syntax Highlighting (Pygments)
+
+### For Whom
+- Writer: prefer text editor > browser
+- Admin the website
+- Blogger, Comopany site, Portfolio, Doc
 
 ### Install
 ### Using
