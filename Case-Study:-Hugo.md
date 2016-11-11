@@ -286,10 +286,183 @@ watch:                      true
 ```
 - Blackfriday
   - a rendering engine
-### Source Organization
 
+### Source Organization
+- single root dir
+- typical structure
+```
+▸ archetypes/
+▸ content/
+▸ data/
+▸ i18n/
+▸ layouts/
+▸ static/
+▸ themes/
+  config.toml
+```
 
 ## Content
+### Organization
+- files: supported formats
+- headers (front matter)
+- dir structure -> default config
+  - should be the same as rendered website
+  - any nested level
+  - top level: section
+  `hugo --uglyURLs`
+
+#### Destinations
+- purposeful content organization
+- reflect site structure
+- control
+  - front matter
+    - determine the destination of a specific piece of content
+    - filename (minus ext)
+    - slug (=name.ext or name)
+    - filepath
+    - section (= type of content (default))
+    - type
+    - path (= section + path to file excluding slug)
+    - url (= relative URL)
+
+### Supported Formats
+- external helpers
+  - Asciidoc
+  - reStructuredText
+- based on .ext
+
+### Front Matter
+- core feature
+- include meta data of the content in the file
+- supported formats
+  - TOML: +++
+  - YAML: ---
+  - JSON: {}
+
+- variables
+  - predefined
+    - required
+      - title
+      - description
+      - date
+      - taxonomies
+    - optional
+      - aliases
+      - draft
+      - publishdate
+      - ...
+      - slug
+      - url
+  - user defined
+  - put on .Params
+    - normalize to lowercase
+### Sections
+
+#### Section Lists
+- auto gen list page for each root section
+- list templates
+
+#### Sections & Types
+- section is default type
+  - layout
+
+### Types
+- full support for diff types
+- a type
+  - unique
+    - set of meta data
+    - template
+    - auto created: `hugo new`, `archetypes`
+- multi-types
+  - eg: Tumblr
+  - photo
+  - quote
+  - post
+- rendered differently
+#### Assigning
+- default = section type
+- `type`
+#### Creating content of type
+- auto populate front matter
+- ultilizing `archetypes`
+
+```sh
+hugo new relative/path/to/content.md
+```
+
+#### Defining a type
+- define
+  - templates
+  - archetypes
+  - views
+
+- type dir
+  - /layouts/post
+- single template
+  - /layouts/post/single.html
+- list template
+  - /layouts/section/post.html
+- views
+  - /layouts/TYPE
+- corresponding archetype
+  - /archetypes/type.md
+
+### Archetypes
+- content builder
+```sh
+hugo new [path/to/content]
+# create empty content fifle
+# date, title
+```
+- with archetype
+  - define default metadata
+- pre-configured front matter
+- use with `hugo new`
+
+#### Example
+1. Create an archetype
+
+```toml
++++
+tags = ["x", "y"]
+categories = ["x", "y"]
++++
+```
+2. Using the archetype
+Creating custom archetypes
+#### Using a different front matter format
+#### Which archetype
+- archetype witn filename = content type
+- archetypes/default.md
+- theme
+- hugo default
+  - title
+  - date
+
+
+### Ordering
+- flexible
+- default
+  - by weight
+  - then date
+  - title
+  - linktitle
+- specified in `list template`
+- unweighted are at the end
+
+#### Assigning weight
+#### Ordering within Taxonomies
+
+### Summaries
+#### Hugo-defined
+#### User-defined: auto split
+#### User-defined: manual split
+#### Showing Summaries
+### Markdown Extras
+
+### Multilingual Mode
+
+### Example
 
 ## Themes
 
