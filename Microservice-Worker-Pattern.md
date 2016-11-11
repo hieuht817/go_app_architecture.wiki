@@ -6,11 +6,14 @@
 # Citizens
 1. Message Types
 - Immutable
+- Message Type & corresponding worker should be backward compatible
 2. Queues: 
 - Reliable, HA
+- Worker Failure Handling: Dead Letter Queue
 3. Worker Types
 - Simple
 - Scalable
+- Continuously Deliverable
 
 ## Constraints
 - 1 Queues - 1 Worker Type
@@ -25,3 +28,7 @@
   b. Retry if fail
 3. Worker does the job
   a. May more loop Message --appended to--> Queue
+
+# Status tracking
+1. Logging
+2. States
