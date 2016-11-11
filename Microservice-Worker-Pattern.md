@@ -1,4 +1,4 @@
-*status: draff
+*status: draft
 # Purpose
 - Easy to scale
 - Asynchronous
@@ -8,11 +8,12 @@
 1. Message Types
 - Immutable
 - Message Type & corresponding worker should be backward compatible
+- The action should be Idempotent
 2. Queues: 
-- Reliable, HA
+- Reliable, HA (best effort)
 - Worker Failure Handling: Dead Letter Queue
 3. Worker Types
-- Simple
+- Stateless
 - Scalable
 - Continuously Deliverable
 
